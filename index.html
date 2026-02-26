@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>СтопыМед | Центр подологии в Челябинске</title>
+    <!-- Подключаем CSS -->
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Подключаем шрифты Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+    <!-- Подключаем Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="/" class="logo">
+                <span class="logo__name">СтопыМед</span>
+                <span class="logo__desc">центр подологии и ортопедии</span>
+            </a>
+            
+            <!-- Кнопка для мобильного меню -->
+            <button class="mobile-nav-toggle" aria-label="Меню">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#about" class="nav__link">О нас</a></li>
+                    <li class="nav__item"><a href="#specialists" class="nav__link">Специалисты</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Услуги и цены</a></li>
+                    <li class="nav__item"><a href="#contacts" class="nav__link">Контакты</a></li>
+                    <li class="nav__item nav__item--mobile">
+                        <a href="https://t.me/stopymed" target="_blank" class="nav__link nav__link--telegram">
+                            <i class="fab fa-telegram-plane"></i> Telegram
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- Контакты в шапке (только для десктопа) -->
+            <div class="header__contacts">
+                <a href="https://t.me/stopymed" target="_blank" class="telegram-link">
+                    <i class="fab fa-telegram-plane"></i>
+                    <span>Telegram</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero-секция -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        <span class="hero__title-big">Центр подологии, ортопедии и дерматологии</span>
+                        <span class="hero__title-sub">Лечение заболеваний стоп и ногтевого аппарата в Челябинске</span>
+                    </h1>
+                    <div class="hero__buttons">
+                        <a href="#appointment" class="btn btn--primary btn--large">
+                            Записаться на прием
+                        </a>
+                        <a href="https://t.me/stopymed" target="_blank" class="btn btn--outline btn--large">
+                            Telegram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Обращение директора -->
+        <section id="about" class="section section--white">
+            <div class="container">
+                <h2 class="section__title">О центре СтопыМед</h2>
+                <div class="director-message">
+                    <div class="director-message__photo">
+                        <img src="#" alt="Яна Сергеевна" class="director-message__img">
+                    </div>
+                    <div class="director-message__text">
+                        <h3>Здравствуйте! Меня зовут Яна Сергеевна, я - главный врач и основатель центра подологии "СтопыМед".</h3>
+                        <p>Наш центр стал синонимом безупречного профессионализма в сфере подологии. Мы - первое медицинское учреждение в Челябинске, оказывающее легальную медицинскую помощь в области лечения заболеваний стоп и ногтевого аппарата.</p>
+                        <p>"СтопыМед" – это команда высококвалифицированных специалистов, преданных своему делу.</p>
+                        <div class="director__stats">
+                            <div class="stat">
+                                <span class="stat__number">12+</span>
+                                <span class="stat__label">лет опыта</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__number">5000+</span>
+                                <span class="stat__label">пациентов</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__number">8</span>
+                                <span class="stat__label">специалистов</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Преимущества -->
+        <section class="section section--light">
+            <div class="container">
+                <h2 class="section__title">Почему выбирают нас?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3 class="feature-card__title">Лечим вросший ноготь без операции</h3>
+                        <p class="feature-card__desc">Благодаря опытным врачам и современным методикам</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <h3 class="feature-card__title">Опытные врачи-подологи</h3>
+                        <p class="feature-card__desc">В команде только квалифицированные специалисты</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3 class="feature-card__title">Удобное расположение</h3>
+                        <p class="feature-card__desc">В центре города, рядом с парковкой</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <h3 class="feature-card__title">Современные технологии</h3>
+                        <p class="feature-card__desc">Европейское оборудование</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Услуги и цены -->
+        <section id="services" class="section section--white">
+            <div class="container">
+                <h2 class="section__title">Наши услуги и цены</h2>
+                <p class="section__subtitle">Мы предлагаем полный спектр подологических услуг</p>
+                
+                <div class="services-categories">
+                    <div class="category-block">
+                        <h3 class="category-title">Подология</h3>
+                        <div class="services-list">
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Пластика околоногтевых валиков</span>
+                                    <span class="service-item__desc">Операция при хроническом врастании ногтя</span>
+                                </div>
+                                <span class="service-item__price">3 500 ₽</span>
+                            </div>
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Лечение вросшего ногтя</span>
+                                    <span class="service-item__desc">Безоперационное лечение</span>
+                                </div>
+                                <span class="service-item__price">2 800 ₽</span>
+                            </div>
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Коррекция ногтевой пластины</span>
+                                    <span class="service-item__desc">Исправление деформаций</span>
+                                </div>
+                                <span class="service-item__price">2 200 ₽</span>
+                            </div>
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Подологический педикюр</span>
+                                    <span class="service-item__desc">Лечебный педикюр</span>
+                                </div>
+                                <span class="service-item__price">1 800 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category-block">
+                        <h3 class="category-title">Ортопедия</h3>
+                        <div class="services-list">
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Консультация ортопеда</span>
+                                </div>
+                                <span class="service-item__price">2 000 ₽</span>
+                            </div>
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Индивидуальные стельки</span>
+                                </div>
+                                <span class="service-item__price">4 500 ₽</span>
+                            </div>
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Лечение плоскостопия</span>
+                                </div>
+                                <span class="service-item__price">2 200 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category-block">
+                        <h3 class="category-title">Дерматология</h3>
+                        <div class="services-list">
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Консультация дерматолога</span>
+                                </div>
+                                <span class="service-item__price">2 000 ₽</span>
+                            </div>
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Лечение подошвенных бородавок</span>
+                                </div>
+                                <span class="service-item__price">1 800 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="category-block">
+                        <h3 class="category-title">Хирургия</h3>
+                        <div class="services-list">
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Консультация хирурга</span>
+                                </div>
+                                <span class="service-item__price">2 000 ₽</span>
+                            </div>
+                            <div class="service-item">
+                                <div class="service-item__info">
+                                    <span class="service-item__title">Хирургическое лечение вросшего ногтя</span>
+                                </div>
+                                <span class="service-item__price">5 500 ₽</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="services-note">
+                    <p><i class="fas fa-info-circle"></i> Точную стоимость уточняйте у администратора</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Специалисты -->
+        <section id="specialists" class="section section--light">
+            <div class="container">
+                <h2 class="section__title">Наши специалисты</h2>
+                
+                <div class="specialists-grid">
+                    <!-- Карточка Яны Сергеевны -->
+                    <div class="specialist-card specialist-card--chief">
+                        <div class="specialist-card__photo">
+                            <img src="#" alt="Яна Сергеевна">
+                        </div>
+                        <h3 class="specialist-card__name">Яна Сергеевна</h3>
+                        <p class="specialist-card__position">Главный врач, хирург-подолог</p>
+                        <p class="specialist-card__exp">Стаж: 12 лет</p>
+                        <p class="specialist-card__price">Прием: 3 500 ₽</p>
+                        <a href="#appointment" class="btn btn--secondary btn--small">Записаться</a>
+                    </div>
+                    
+                    <div class="specialist-card">
+                        <div class="specialist-card__photo">
+                            <img src="#" alt="Анна Петрова">
+                        </div>
+                        <h3 class="specialist-card__name">Петрова Анна Игоревна</h3>
+                        <p class="specialist-card__position">Врач-дерматовенеролог</p>
+                        <p class="specialist-card__exp">Стаж: 8 лет</p>
+                        <p class="specialist-card__price">Прием: 2 800 ₽</p>
+                        <a href="#appointment" class="btn btn--secondary btn--small">Записаться</a>
+                    </div>
+                    
+                    <div class="specialist-card">
+                        <div class="specialist-card__photo">
+                            <img src="#" alt="Сергей Иванов">
+                        </div>
+                        <h3 class="specialist-card__name">Иванов Сергей Павлович</h3>
+                        <p class="specialist-card__position">Травматолог-ортопед</p>
+                        <p class="specialist-card__exp">Стаж: 15 лет</p>
+                        <p class="specialist-card__price">Прием: 3 200 ₽</p>
+                        <a href="#appointment" class="btn btn--secondary btn--small">Записаться</a>
+                    </div>
+                    
+                    <div class="specialist-card">
+                        <div class="specialist-card__photo">
+                            <img src="#" alt="Елена Смирнова">
+                        </div>
+                        <h3 class="specialist-card__name">Смирнова Елена Викторовна</h3>
+                        <p class="specialist-card__position">Медсестра, подогигиенист</p>
+                        <p class="specialist-card__exp">Стаж: 6 лет</p>
+                        <p class="specialist-card__price">Прием: 1 800 ₽</p>
+                        <a href="#appointment" class="btn btn--secondary btn--small">Записаться</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Акции -->
+        <section class="section section--accent">
+            <div class="container">
+                <div class="promo-banner">
+                    <h2 class="promo-banner__title">Акции</h2>
+                    <div class="promo-grid">
+                        <div class="promo-item">
+                            <span class="promo-item__badge">-15%</span>
+                            <h3>Первичный прием</h3>
+                            <p>Скидка 15% для новых пациентов</p>
+                        </div>
+                        <div class="promo-item">
+                            <span class="promo-item__badge">-20%</span>
+                            <h3>Педикюр</h3>
+                            <p>Скидка на лечебный педикюр в будни</p>
+                        </div>
+                        <div class="promo-item">
+                            <span class="promo-item__badge">Бесплатно</span>
+                            <h3>Консультация</h3>
+                            <p>При лечении вросшего ногтя</p>
+                        </div>
+                    </div>
+                    <p class="promo-banner__note">* после записи оператор уточнит детали</p>
+                    <a href="#appointment" class="btn btn--primary btn--large">Получить консультацию</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма записи -->
+        <section class="section section--light" id="appointment">
+            <div class="container">
+                <div class="appointment-form-container">
+                    <h2 class="section__title">Записаться на прием</h2>
+                    <p class="appointment-form__desc">Оставьте номер телефона, мы перезвоним</p>
+                    
+                    <form id="appointment-form" class="appointment-form">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" placeholder="Как к вам обращаться">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Ваш телефон <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Интересует услуга</label>
+                            <select id="service" name="service">
+                                <option value="">Выберите услугу</option>
+                                <option value="plastika">Пластика околоногтевых валиков</option>
+                                <option value="vrosshiy">Лечение вросшего ногтя</option>
+                                <option value="pedikur">Подологический педикюр</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group form-group--consent">
+                            <input type="checkbox" id="consent" name="consent" checked required>
+                            <label for="consent">Согласие на обработку данных</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--large">Записаться</button>
+                    </form>
+                    <div id="form-success" class="form-success hidden">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Спасибо! Мы свяжемся с вами.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contacts" class="section section--white">
+            <div class="container">
+                <h2 class="section__title">Контакты</h2>
+                <div class="contacts-grid">
+                    <div class="contacts-info">
+                        <div class="contacts-info__header">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Адрес</h3>
+                        </div>
+                        <p>г. Челябинск, пр. Ленина, 41</p>
+                        <p>Центральный район, вход с торца</p>
+                        
+                        <div class="contacts-info__header">
+                            <i class="fas fa-phone-alt"></i>
+                            <h3>Телефон</h3>
+                        </div>
+                        <p><a href="tel:+73512345678">+7 (351) 234-56-78</a></p>
+                        
+                        <div class="contacts-info__header">
+                            <i class="fab fa-telegram"></i>
+                            <h3>Telegram</h3>
+                        </div>
+                        <p><a href="https://t.me/stopymed" target="_blank">@stopymed</a></p>
+                        
+                        <div class="contacts-info__header">
+                            <i class="fas fa-clock"></i>
+                            <h3>Режим работы</h3>
+                        </div>
+                        <p>Пн-Пт: 9:00 - 20:00</p>
+                        <p>Сб: 10:00 - 18:00</p>
+                        <p>Вс: выходной</p>
+                        
+                        <div class="contacts-info__header">
+                            <i class="fas fa-bus"></i>
+                            <h3>Как добраться</h3>
+                        </div>
+                        <p>Остановка "Площадь Революции"</p>
+                        <p>Автобусы: 1, 4, 14, 15, 18, 27, 31</p>
+                        <p>Троллейбусы: 7, 12, 17, 19</p>
+                    </div>
+                    
+                    <div class="contacts-map">
+                        <iframe src="https://yandex.ru/map-widget/v1/?ll=61.400549%2C55.159902&z=17&pt=61.400549,55.159902&mode=search&text=%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%20%D0%BF%D1%80%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2041" width="100%" height="300" frameborder="0" allowfullscreen="true" style="border-radius: 12px;"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <div class="footer__logo">СтопыМед</div>
+                    <p>Центр подологии в Челябинске</p>
+                </div>
+                <div class="footer__col">
+                    <h4>Навигация</h4>
+                    <ul class="footer__links">
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#specialists">Специалисты</a></li>
+                        <li><a href="#services">Услуги</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Контакты</h4>
+                    <p>пр. Ленина, 41</p>
+                    <p>+7 (351) 234-56-78</p>
+                    <p>info@stopymed.ru</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2025 СтопыМед. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключаем JS -->
+    <script src="./js/script.js"></script>
+</body>
+</html>
